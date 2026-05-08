@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Aslı Kaleli | Portfolio</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&amp;family=Inter:wght@200;300;400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined&display=swap" rel="stylesheet"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet"/>
+<style>
+        body {
+            background-color: #000000;
+            color: #e2e2e2;
+            overflow-x: hidden;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(32px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        .glass-card:hover {
+            border-color: #95d0d8;
+            transition: all 0.3s ease;
+        }
+        .glow-cyan {
+            box-shadow: 0 0 20px rgba(149, 208, 216, 0.15);
+        }
+        .text-glow {
+            text-shadow: 0 0 10px rgba(149, 208, 216, 0.3);
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "primary": "#d5faff",
+                      "primary-fixed-dim": "#95d0d8",
+                      "surface-container-highest": "#353535",
+                      "on-tertiary-container": "#6331eb",
+                      "on-background": "#e2e2e2",
+                      "on-primary": "#00363c",
+                      "on-secondary-fixed-variant": "#324b4d",
+                      "on-primary-container": "#27656d",
+                      "tertiary": "#f7f0ff",
+                      "tertiary-fixed": "#e7deff",
+                      "on-tertiary-fixed": "#1e0060",
+                      "on-error": "#690005",
+                      "primary-container": "#a5e1e9",
+                      "surface-dim": "#131313",
+                      "background": "#131313",
+                      "surface-bright": "#393939",
+                      "secondary-fixed": "#cde7ea",
+                      "on-tertiary-fixed-variant": "#4c00d3",
+                      "tertiary-container": "#dbd0ff",
+                      "inverse-on-surface": "#303030",
+                      "surface-tint": "#95d0d8",
+                      "error": "#ffb4ab",
+                      "inverse-surface": "#e2e2e2",
+                      "surface-container-high": "#2a2a2a",
+                      "on-primary-fixed-variant": "#044f56",
+                      "on-primary-fixed": "#001f23",
+                      "inverse-primary": "#29676e",
+                      "on-secondary": "#1c3437",
+                      "outline-variant": "#40484a",
+                      "on-tertiary": "#350097",
+                      "on-secondary-container": "#a0babd",
+                      "on-secondary-fixed": "#051f22",
+                      "tertiary-fixed-dim": "#ccbeff",
+                      "surface-container-lowest": "#0e0e0e",
+                      "on-surface": "#e2e2e2",
+                      "on-surface-variant": "#bfc8c9",
+                      "secondary-fixed-dim": "#b1cbce",
+                      "surface": "#131313",
+                      "outline": "#899294",
+                      "on-error-container": "#ffdad6",
+                      "primary-fixed": "#b0edf5",
+                      "surface-variant": "#353535",
+                      "error-container": "#93000a",
+                      "secondary": "#b1cbce",
+                      "secondary-container": "#324b4d",
+                      "surface-container-low": "#1b1b1b",
+                      "surface-container": "#1f1f1f"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "gutter": "2rem",
+                      "section-padding": "8rem",
+                      "unit": "4px",
+                      "stack-md": "1.5rem",
+                      "stack-sm": "0.5rem",
+                      "stack-lg": "4rem",
+                      "container-max": "1200px"
+              },
+              "fontFamily": {
+                      "label-mono": ["JetBrains Mono"],
+                      "body-lg": ["Inter"],
+                      "h1": ["Inter"],
+                      "display": ["Inter"],
+                      "h2": ["Inter"],
+                      "body-md": ["Inter"]
+              },
+              "fontSize": {
+                      "label-mono": ["0.875rem", { "lineHeight": "1.5", "letterSpacing": "0.05em", "fontWeight": "400" }],
+                      "body-lg": ["1.125rem", { "lineHeight": "1.7", "letterSpacing": "0em", "fontWeight": "300" }],
+                      "h1": ["3rem", { "lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "300" }],
+                      "display": ["4.5rem", { "lineHeight": "1.1", "letterSpacing": "-0.04em", "fontWeight": "200" }],
+                      "h2": ["2rem", { "lineHeight": "1.3", "letterSpacing": "-0.01em", "fontWeight": "400" }],
+                      "body-md": ["1rem", { "lineHeight": "1.6", "letterSpacing": "0em", "fontWeight": "300" }]
+              }
+            },
+          },
+        }
+      </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background selection:bg-primary-container selection:text-on-primary-container">
+<!-- Ambient Blobs -->
+<div class="fixed top-0 left-0 w-full h-full overflow-hidden pointer-events-none -z-10">
+<div class="absolute top-[-10%] left-[-10%] w-[50%] h-[50%] bg-primary-container/10 blur-[120px] rounded-full"></div>
+<div class="absolute bottom-[-10%] right-[-10%] w-[60%] h-[60%] bg-on-tertiary-container/5 blur-[150px] rounded-full"></div>
+</div>
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full bg-black/40 backdrop-blur-3xl border-b border-white/5 shadow-[0_4px_30px_rgba(0,0,0,0.5)] z-50">
+<div class="flex justify-between items-center max-w-container-max mx-auto px-gutter py-4 w-full">
+<!-- Desktop Navigation (Left Aligned) -->
+<nav class="hidden md:flex items-center gap-8">
+<a href="#About" class="font-label-mono text-[11px] text-on-surface-variant hover:text-primary transition-all tracking-widest uppercase hover:text-glow">/ About</a>
+<a href="#Skills" class="font-label-mono text-[11px] text-on-surface-variant hover:text-primary transition-all tracking-widest uppercase hover:text-glow">/ Skills</a>
+<a href="#Projects" class="font-label-mono text-[11px] text-on-surface-variant hover:text-primary transition-all tracking-widest uppercase hover:text-glow">/ Projects</a>
+<a href="#Contact" class="font-label-mono text-[11px] text-on-surface-variant hover:text-primary transition-all tracking-widest uppercase hover:text-glow">/ Contact</a>
+</nav>
+
+<div class="flex items-center gap-4">
+<button class="bg-primary/10 text-primary border border-primary/20 font-label-mono text-[10px] px-6 py-2 rounded-full hover:bg-primary hover:text-on-primary transition-all duration-300 uppercase tracking-widest font-bold">
+                RESUME
+            </button>
+</div>
+</div>
+</header>
+<main class="pt-24 pb-20">
+<!-- Hero Section -->
+<section class="px-gutter min-h-screen flex flex-col justify-center items-center text-center relative overflow-hidden" id="Home">
+<div class="absolute inset-0 -z-10">
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-primary/5 blur-[120px] rounded-full"></div>
+</div>
+
+<div class="mb-12 relative group">
+<div class="absolute inset-0 bg-primary/30 blur-3xl rounded-full scale-90 group-hover:scale-110 transition-all duration-700 opacity-50"></div>
+<img alt="Aslı Kaleli" class="w-48 h-48 rounded-[2rem] border border-white/10 relative z-10 grayscale hover:grayscale-0 transition-all duration-700 object-cover rotate-3 group-hover:rotate-0 shadow-2xl" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBsHWwiUZ-sI609-ptGSUC08TZTgePwPLgdjWVbewIWjv4xpZLy-Mys9KHNiXVAhCEHXdnvSuoYN2vH9zQLX1QjUzi05gKAUu0R9pD5W1L7aolT5wBMsteYr58XFC_FieWb9Wh8t-buwWnUmNaJo9k67-uenEKVFi33zrrCh_iufUnuF-qV-oX_UWO87nE-pGjAz4_qIyt37wf1ES14Q-F7A_ER_-p8Cu_rUdNNEdlZDbke6nP8FlZ1LXpxXu3tz4UYKwG2ioZLmbo"/>
+<div class="absolute -bottom-4 -right-4 bg-surface-container p-3 rounded-2xl border border-white/10 shadow-xl z-20 animate-bounce">
+<span class="material-symbols-outlined text-primary text-2xl" data-icon="rocket_launch">rocket_launch</span>
+</div>
+</div>
+
+<div class="space-y-6 max-w-3xl">
+<div class="flex items-center justify-center gap-4 mb-6">
+<p class="font-label-mono text-primary tracking-[0.3em] uppercase text-[10px] animate-pulse">Available for new opportunities</p>
+<span class="w-1 h-1 bg-white/20 rounded-full"></span>
+<p class="font-label-mono text-on-surface-variant tracking-[0.3em] uppercase text-[10px]">Istanbul, Turkey</p>
+</div>
+<h1 class="font-display text-[5rem] leading-[0.9] text-white tracking-tighter mb-4">
+        Engineering <br/> <span class="text-primary italic">the Future.</span>
+</h1>
+<p class="font-body-lg text-on-surface-variant max-w-xl mx-auto text-xl leading-relaxed">
+        Hi, I'm Aslı. A Computer Engineering student and Full Stack Developer. I transform complex problems into elegant digital solutions.
+</p>
+</div>
+
+<div class="flex flex-col sm:flex-row gap-6 mt-12 w-full max-w-md">
+<a href="#Projects" class="flex-1 bg-primary text-on-primary font-label-mono font-bold py-5 rounded-2xl shadow-[0_10px_40px_rgba(149,208,216,0.3)] hover:scale-105 active:scale-95 transition-all text-center uppercase tracking-widest">
+        View My Projects
+</a>
+<a href="#Contact" class="flex-1 glass-card py-5 rounded-2xl font-label-mono text-on-surface hover:bg-white/10 active:scale-95 transition-all text-center uppercase tracking-widest">
+        Get In Touch
+</a>
+</div>
+
+<div class="absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce opacity-30">
+<span class="material-symbols-outlined text-3xl">expand_more</span>
+</div>
+</section>
+<!-- About Section -->
+<section class="px-gutter py-section-padding" id="About">
+<div class="mb-10">
+<p class="font-label-mono text-primary mb-2 text-sm tracking-widest">/ ABOUT_ME</p>
+<h2 class="font-h2 text-on-surface">Architecting digital solutions with precision and passion.</h2>
+</div>
+<div class="glass-card p-6 rounded-2xl mb-8">
+<p class="font-body-md text-on-surface-variant leading-relaxed">
+                    Based in Turkey, I'm currently finishing my degree in Computer Engineering. My work focuses on building scalable web architectures and immersive user experiences that bridge the gap between aesthetics and functionality.
+                </p>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="glass-card p-4 rounded-xl">
+<p class="font-display text-2xl text-primary">3+</p>
+<p class="font-label-mono text-[10px] text-on-surface-variant uppercase">Years Dev</p>
+</div>
+<div class="glass-card p-4 rounded-xl">
+<p class="font-display text-2xl text-primary">15+</p>
+<p class="font-label-mono text-[10px] text-on-surface-variant uppercase">Projects Done</p>
+</div>
+</div>
+</section>
+<!-- Skills Section -->
+<section class="px-gutter py-section-padding bg-surface-container-lowest/50" id="Skills">
+<div class="mb-10 text-center">
+<p class="font-label-mono text-primary mb-2 text-sm tracking-widest uppercase">/ Technical_Matrix</p>
+</div>
+<div class="grid grid-cols-1 gap-6">
+<!-- Skill Card -->
+<div class="glass-card p-6 rounded-2xl border-l-4 border-l-primary">
+<div class="flex items-center gap-4 mb-4">
+<span class="material-symbols-outlined text-primary" data-icon="terminal">terminal</span>
+<h3 class="font-h2 text-xl text-on-surface">Frontend</h3>
+</div>
+<div class="flex flex-wrap gap-2">
+<span class="bg-white/5 px-3 py-1 rounded text-[12px] font-label-mono">React</span>
+<span class="bg-white/5 px-3 py-1 rounded text-[12px] font-label-mono">Next.js</span>
+<span class="bg-white/5 px-3 py-1 rounded text-[12px] font-label-mono">TailwindCSS</span>
+<span class="bg-white/5 px-3 py-1 rounded text-[12px] font-label-mono">Three.js</span>
+</div>
+</div>
+<div class="glass-card p-6 rounded-2xl border-l-4 border-l-primary-fixed-dim">
+<div class="flex items-center gap-4 mb-4">
+<span class="material-symbols-outlined text-primary-fixed-dim" data-icon="database">database</span>
+<h3 class="font-h2 text-xl text-on-surface">Backend</h3>
+</div>
+<div class="flex flex-wrap gap-2">
+<span class="bg-white/5 px-3 py-1 rounded text-[12px] font-label-mono">Node.js</span>
+<span class="bg-white/5 px-3 py-1 rounded text-[12px] font-label-mono">PostgreSQL</span>
+<span class="bg-white/5 px-3 py-1 rounded text-[12px] font-label-mono">Redis</span>
+<span class="bg-white/5 px-3 py-1 rounded text-[12px] font-label-mono">GraphQL</span>
+</div>
+</div>
+<div class="glass-card p-6 rounded-2xl border-l-4 border-l-on-secondary-container">
+<div class="flex items-center gap-4 mb-4">
+<span class="material-symbols-outlined text-on-secondary-container" data-icon="cloud">cloud</span>
+<h3 class="font-h2 text-xl text-on-surface">Infrastructure</h3>
+</div>
+<div class="flex flex-wrap gap-2">
+<span class="bg-white/5 px-3 py-1 rounded text-[12px] font-label-mono">Docker</span>
+<span class="bg-white/5 px-3 py-1 rounded text-[12px] font-label-mono">AWS</span>
+<span class="bg-white/5 px-3 py-1 rounded text-[12px] font-label-mono">CI/CD</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Projects Section -->
+<section class="px-gutter py-section-padding bg-black" id="Projects">
+<div class="max-w-container-max mx-auto">
+<div class="mb-16">
+<p class="font-label-mono text-primary mb-4 text-sm tracking-[0.3em] uppercase">/ Projelerim</p>
+<h2 class="font-display text-5xl text-white tracking-tighter">Mühendislik Çözümlerim.</h2>
+</div>
+
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<!-- Project 1: Ruby-Cafe -->
+<div class="group relative overflow-hidden rounded-3xl bg-surface-container border border-white/5 hover:border-primary/30 transition-all duration-500">
+<div class="aspect-video overflow-hidden">
+<img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&q=80&w=1000" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 opacity-60 group-hover:opacity-100" alt="Ruby-Cafe"/>
+</div>
+<div class="p-8">
+<div class="flex justify-between items-start mb-4">
+<h3 class="font-h2 text-2xl text-white">Ruby-Cafe</h3>
+<a href="https://github.com/aslikaleli/Ruby-Cafe" target="_blank" class="material-symbols-outlined text-primary group-hover:translate-x-2 transition-transform">open_in_new</a>
+</div>
+<p class="text-on-surface-variant font-body-md mb-6">Müşteri hizmetlerini ve sipariş yönetimini kolaylaştıran kapsamlı kafe yönetim sistemi.</p>
+<div class="flex gap-3">
+<span class="font-label-mono text-[10px] px-3 py-1 bg-white/5 rounded-full border border-white/10 uppercase">C# (.NET)</span>
+<span class="font-label-mono text-[10px] px-3 py-1 bg-white/5 rounded-full border border-white/10 uppercase">Database</span>
+</div>
+</div>
+</div>
+
+<!-- Project 2: MarketKasaProgrami -->
+<div class="group relative overflow-hidden rounded-3xl bg-surface-container border border-white/5 hover:border-primary/30 transition-all duration-500">
+<div class="aspect-video overflow-hidden">
+<img src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&q=80&w=1000" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 opacity-60 group-hover:opacity-100" alt="Market POS"/>
+</div>
+<div class="p-8">
+<div class="flex justify-between items-start mb-4">
+<h3 class="font-h2 text-2xl text-white">Market Kasa Programı</h3>
+<a href="https://github.com/aslikaleli/MarketKasaProgrami" target="_blank" class="material-symbols-outlined text-primary group-hover:translate-x-2 transition-transform">open_in_new</a>
+</div>
+<p class="text-on-surface-variant font-body-md mb-6">Ürün stok yönetimi ve işlem hesaplamalarını yapan perakende satış (POS) uygulaması.</p>
+<div class="flex gap-3">
+<span class="font-label-mono text-[10px] px-3 py-1 bg-white/5 rounded-full border border-white/10 uppercase">C# (.NET)</span>
+<span class="font-label-mono text-[10px] px-3 py-1 bg-white/5 rounded-full border border-white/10 uppercase">Retail Tech</span>
+</div>
+</div>
+</div>
+
+<!-- Project 3: BilgiYarismasi -->
+<div class="group relative overflow-hidden rounded-3xl bg-surface-container border border-white/5 hover:border-primary/30 transition-all duration-500">
+<div class="aspect-video overflow-hidden">
+<img src="https://images.unsplash.com/photo-1606326608606-aa0b62935f2b?auto=format&fit=crop&q=80&w=1000" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 opacity-60 group-hover:opacity-100" alt="Quiz Game"/>
+</div>
+<div class="p-8">
+<div class="flex justify-between items-start mb-4">
+<h3 class="font-h2 text-2xl text-white">Bilgi Yarışması</h3>
+<a href="https://github.com/aslikaleli/BilgiYarismasi" target="_blank" class="material-symbols-outlined text-primary group-hover:translate-x-2 transition-transform">open_in_new</a>
+</div>
+<p class="text-on-surface-variant font-body-md mb-6">Dinamik bir arayüz üzerinden kullanıcıların bilgilerini test edebileceği interaktif yarışma oyunu.</p>
+<div class="flex gap-3">
+<span class="font-label-mono text-[10px] px-3 py-1 bg-white/5 rounded-full border border-white/10 uppercase">C# (.NET)</span>
+<span class="font-label-mono text-[10px] px-3 py-1 bg-white/5 rounded-full border border-white/10 uppercase">Game Design</span>
+</div>
+</div>
+</div>
+
+<!-- Project 4: ATM Simulator -->
+<div class="group relative overflow-hidden rounded-3xl bg-surface-container border border-white/5 hover:border-primary/30 transition-all duration-500">
+<div class="aspect-video overflow-hidden">
+<img src="https://images.unsplash.com/photo-1556742044-3c52d6e88c62?auto=format&fit=crop&q=80&w=1000" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 opacity-60 group-hover:opacity-100" alt="ATM Simulator"/>
+</div>
+<div class="p-8">
+<div class="flex justify-between items-start mb-4">
+<h3 class="font-h2 text-2xl text-white">ATM Simülatörü</h3>
+<a href="https://github.com/aslikaleli/Basic-Atm-Simulator" target="_blank" class="material-symbols-outlined text-primary group-hover:translate-x-2 transition-transform">open_in_new</a>
+</div>
+<p class="text-on-surface-variant font-body-md mb-6">Bakiye sorgulama ve para çekme gibi temel bankacılık özelliklerini içeren terminal tabanlı C projesi.</p>
+<div class="flex gap-3">
+<span class="font-label-mono text-[10px] px-3 py-1 bg-white/5 rounded-full border border-white/10 uppercase">C</span>
+<span class="font-label-mono text-[10px] px-3 py-1 bg-white/5 rounded-full border border-white/10 uppercase">Banking Logic</span>
+</div>
+</div>
+</div>
+</div>
+
+<div class="mt-16 text-center">
+<a href="https://github.com/aslikaleli" target="_blank" class="inline-flex items-center gap-3 glass-card px-8 py-4 rounded-2xl font-label-mono text-sm text-primary hover:bg-primary/10 transition-all group">
+        MORE ON GITHUB
+<span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+</div>
+</section>
+
+<!-- Contact Section -->
+<section class="px-gutter py-section-padding relative" id="Contact">
+<div class="max-w-3xl mx-auto text-center">
+<div class="mb-12">
+<p class="font-label-mono text-primary mb-4 text-sm tracking-[0.3em] uppercase">/ Contact</p>
+<h2 class="font-display text-6xl text-white tracking-tighter mb-6">Let's build something <span class="text-primary italic">extraordinary.</span></h2>
+<p class="text-on-surface-variant text-xl">I'm always open to new projects and collaborations.</p>
+</div>
+
+<div class="glass-card p-8 md:p-12 rounded-[3rem] border border-primary/20 relative overflow-hidden">
+<div class="absolute top-0 right-0 p-8 opacity-5">
+<span class="material-symbols-outlined text-9xl text-primary">send</span>
+</div>
+
+<form action="https://formspree.io/f/aslikaleli7@gmail.com" method="POST" class="relative z-10 space-y-6 text-left max-w-xl mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="space-y-2">
+<label class="font-label-mono text-[10px] text-primary tracking-widest uppercase ml-2">Name</label>
+<input type="text" name="name" required class="w-full bg-white/5 border border-white/10 rounded-2xl px-6 py-4 text-white focus:outline-none focus:border-primary/50 transition-colors" placeholder="John Doe"/>
+</div>
+<div class="space-y-2">
+<label class="font-label-mono text-[10px] text-primary tracking-widest uppercase ml-2">Email</label>
+<input type="email" name="email" required class="w-full bg-white/5 border border-white/10 rounded-2xl px-6 py-4 text-white focus:outline-none focus:border-primary/50 transition-colors" placeholder="john@example.com"/>
+</div>
+</div>
+<div class="space-y-2">
+<label class="font-label-mono text-[10px] text-primary tracking-widest uppercase ml-2">Message</label>
+<textarea name="message" required rows="4" class="w-full bg-white/5 border border-white/10 rounded-2xl px-6 py-4 text-white focus:outline-none focus:border-primary/50 transition-colors resize-none" placeholder="How can I help you?"></textarea>
+</div>
+<button type="submit" class="w-full bg-primary text-on-primary font-label-mono font-bold py-5 rounded-2xl shadow-[0_10px_40px_rgba(149,208,216,0.2)] hover:scale-[1.02] active:scale-95 transition-all uppercase tracking-widest">
+        Send Message
+</button>
+</form>
+<div class="mt-12 pt-12 border-t border-white/5 flex flex-col items-center gap-6">
+<p class="font-label-mono text-[10px] text-on-surface-variant tracking-widest uppercase">Or reach me directly at</p>
+<a href="https://www.linkedin.com/in/asl%C4%B1-kaleli-336670348/" class="font-label-mono text-sm text-on-surface-variant hover:text-primary hover:underline cursor-pointer uppercase flex items-center gap-1" title="LinkedIn profilime git" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin text-primary text-2xl"></i>LinkedIn</a>
+<a href="https://github.com/aslikaleli" class="font-label-mono text-sm text-on-surface-variant hover:text-primary hover:underline cursor-pointer uppercase flex items-center gap-1" title="GitHub hesabıma git" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github text-primary text-2xl"></i>GitHub</a>
+<a href="tel:5061482470" class="font-label-mono text-sm text-on-surface-variant hover:text-primary uppercase flex items-center gap-1"><i class="fa-solid fa-phone text-primary text-2xl"></i>5061482470</a>
+</div>
+
+</div>
+</div>
+</section>
+</main>
+<!-- Navigation Drawer (Bottom Bar for Mobile) -->
+<nav class="fixed bottom-0 left-0 w-full bg-background/95 backdrop-blur-2xl border-t border-white/5 py-3 px-gutter z-50 md:hidden">
+<div class="flex justify-between items-center">
+<a class="flex flex-col items-center gap-1 text-primary" href="#Home">
+<span class="material-symbols-outlined" data-icon="home" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="font-label-mono text-[10px]">Home</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-on-surface-variant hover:text-primary transition-colors" href="#About">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-label-mono text-[10px]">About</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-on-surface-variant hover:text-primary transition-colors" href="#Skills">
+<span class="material-symbols-outlined" data-icon="code">code</span>
+<span class="font-label-mono text-[10px]">Skills</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-on-surface-variant hover:text-primary transition-colors" href="#Timeline">
+<span class="material-symbols-outlined" data-icon="history_edu">history_edu</span>
+<span class="font-label-mono text-[10px]">Timeline</span>
+</a>
+</div>
+</nav>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest py-section-padding border-t border-white/5">
+<div class="max-w-container-max mx-auto px-gutter flex flex-col items-center gap-stack-md">
+<div class="flex gap-6 mb-4">
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-mono text-sm" href="#">GITHUB</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-mono text-sm" href="#">LINKEDIN</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-mono text-sm" href="#">TWITTER</a>
+</div>
+<p class="font-label-mono text-[10px] text-center text-on-surface-variant opacity-50">
+                © 2024 ASLI KALELI. ARCHITECTED FOR THE FUTURE.
+            </p>
+</div>
+</footer>
+</body></html>
